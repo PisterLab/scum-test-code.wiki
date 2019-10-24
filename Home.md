@@ -4,3 +4,5 @@ Welcome to the scum-test-code wiki!
 
 [Digital System User Guide](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2016/EECS-2016-71.html)
 
+[Receiver Documentation (Wheeler Dissertation)](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-36.pdf)
+
