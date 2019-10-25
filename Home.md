@@ -6,4 +6,4 @@ Welcome to the scum-test-code wiki!
 
 [Receiver Documentation (Wheeler Dissertation)](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-36.pdf)
 
-[Generic M0 User Guide (NVIC, Interrupt Control Registers)](http://infocenter.arm.com/help/topic/com.arm.doc.dui0497a/DUI0497A_cortex_m0_r0p0_generic_ug.pdf)
+[Generic Cortex M0 User Guide (NVIC, Interrupt Control Registers)](http://infocenter.arm.com/help/topic/com.arm.doc.dui0497a/DUI0497A_cortex_m0_r0p0_generic_ug.pdf)
